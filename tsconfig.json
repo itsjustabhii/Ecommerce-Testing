@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "ignoreDeprecations": "6.0",
+    "types": ["node"],
+    "module": "commonjs",
+    "target": "es2020",
+    "moduleResolution": "node"
+  }
+}
